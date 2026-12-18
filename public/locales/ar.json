@@ -1,0 +1,188 @@
+{
+  "app": {
+    "title": "لاب كير — دعم معامل الجامعة",
+    "metaDescription": "منصة متابعة صيانة ودعم معامل الهندسة وعلوم الحاسب بجامعة أكتوبر للعلوم الحديثة والآداب.",
+    "brandName": "لاب كير",
+    "brandTag": "جامعة MSA · معامل الهندسة وعلوم الحاسب",
+    "skipToContent": "انتقل إلى المحتوى الرئيسي"
+  },
+  "nav": {
+    "ariaLabel": "التنقل الرئيسي",
+    "requests": "البلاغات",
+    "labs": "المعامل",
+    "newRequest": "تسجيل بلاغ",
+    "signIn": "تسجيل الدخول",
+    "signOut": "تسجيل الخروج",
+    "switchLang": "English",
+    "switchLangAria": "التبديل إلى اللغة الإنجليزية",
+    "themeToDark": "داكن",
+    "themeToLight": "فاتح",
+    "themeAriaDark": "التبديل إلى الوضع الداكن",
+    "themeAriaLight": "التبديل إلى الوضع الفاتح"
+  },
+  "hero": {
+    "heading": "دعم معامل الجامعة",
+    "lead": "تابع أعطال الأجهزة، انقطاع الشبكة، ومعدات المعامل داخل مباني الهندسة وعلوم الحاسب بوضوح وسرعة."
+  },
+  "metrics": {
+    "ariaLabel": "ملخص حالة البلاغات",
+    "open": "مفتوح",
+    "inProgress": "قيد المعالجة",
+    "resolved": "تم الحل",
+    "totalLabs": "المعامل النشطة"
+  },
+  "filters": {
+    "sectionTitle": "قائمة بلاغات الدعم",
+    "searchLabel": "بحث",
+    "searchPlaceholder": "ابحث في الوصف أو رقم الجهاز أو المعمل…",
+    "labLabel": "المعمل",
+    "allLabs": "جميع المعامل",
+    "statusLabel": "الحالة",
+    "allStatuses": "جميع الحالات",
+    "categoryLabel": "الفئة",
+    "allCategories": "جميع الفئات",
+    "priorityLabel": "الأولوية",
+    "allPriorities": "جميع الأولويات",
+    "reset": "إعادة ضبط الفلاتر",
+    "resultsCount": "عرض {count} بلاغات",
+    "resultsCountSingle": "عرض بلاغ واحد"
+  },
+  "status": {
+    "open": "مفتوح",
+    "in_progress": "قيد المعالجة",
+    "resolved": "تم الحل"
+  },
+  "category": {
+    "hardware": "أجهزة ومكونات",
+    "software": "برمجيات وأنظمة",
+    "network": "شبكات واتصال",
+    "equipment": "معدات معملية"
+  },
+  "priority": {
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "مرتفعة"
+  },
+  "roles": {
+    "student": "طالب",
+    "technician": "فني معامل"
+  },
+  "card": {
+    "ticketId": "#{id}",
+    "reportedBy": "بواسطة {name}",
+    "assignedTo": "مُسند إلى {name}",
+    "unassigned": "بانتظار الإسناد",
+    "updatedAt": "آخر تحديث {date}",
+    "reviewAction": "مراجعة البلاغ",
+    "detailsAction": "عرض التفاصيل",
+    "cancelAction": "إلغاء البلاغ",
+    "noteLabel": "ملاحظة الفني"
+  },
+  "empty": {
+    "title": "لا توجد بلاغات مطابقة",
+    "body": "جرّب تعديل خيارات التصفية أو سجّل بلاغ عطل جديد لأحد الأجهزة أو المناضد.",
+    "action": "مسح الفلاتر"
+  },
+  "labs": {
+    "sectionTitle": "معامل الحرم الجامعي",
+    "buildingFloor": "{building} · الطابق {floor}",
+    "capacity": "{count} جهاز عمل",
+    "openCount": "{count} مفتوح",
+    "filterByLab": "عرض البلاغات"
+  },
+  "auth": {
+    "dialogTitle": "تسجيل الدخول إلى لاب كير",
+    "dialogIntro": "استخدم حساب المعمل الجامعي لتسجيل بلاغات الأعطال أو إدارة حالتها.",
+    "usernameLabel": "اسم المستخدم",
+    "usernamePlaceholder": "مثال: student1…",
+    "passwordLabel": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور…",
+    "submit": "دخول",
+    "submitting": "جارٍ تسجيل الدخول…",
+    "cancel": "إغلاق",
+    "demoHintTitle": "حسابات تجريبية (خريف 2026)",
+    "demoStudent1": "طالب: student1 / StudentPass1!",
+    "demoStudent2": "طالب: student2 / StudentPass2!",
+    "demoTech1": "فني معامل: tech1 / TechPass2026!",
+    "signedInAs": "{name}",
+    "signInSuccess": "تم تسجيل الدخول باسم {name}.",
+    "signOutSuccess": "تم تسجيل الخروج بنجاح."
+  },
+  "create": {
+    "dialogTitle": "تسجيل بلاغ عطل في معمل",
+    "dialogIntro": "اشرح العطل بدقة ليسهل على الفني تشخيص المشكلة وإصلاحها بسرعة.",
+    "labLabel": "المعمل",
+    "labPlaceholder": "اختر المعمل…",
+    "workstationLabel": "رقم الجهاز أو المنضدة",
+    "workstationPlaceholder": "مثال: WS-14 أو BENCH-03…",
+    "workstationHint": "بحد أقصى 40 حرفاً.",
+    "categoryLabel": "فئة العطل",
+    "priorityLabel": "الأولوية",
+    "summaryLabel": "وصف المشكلة",
+    "summaryPlaceholder": "اذكر ما حدث ومتى يظهر العطل…",
+    "summaryHint": "بين 10 و300 حرف.",
+    "submit": "إرسال البلاغ",
+    "submitting": "جارٍ الإرسال…",
+    "cancel": "إلغاء",
+    "successToast": "تم تسجيل البلاغ #{id} لمعمل {lab} ({workstation}).",
+    "signInRequired": "يرجى تسجيل الدخول لتسجيل بلاغ جديد."
+  },
+  "review": {
+    "dialogTitle": "بلاغ رقم #{id}",
+    "labWorkstation": "{lab} — {workstation}",
+    "statusLabel": "الحالة الحالية",
+    "summaryLabel": "وصف العطل",
+    "metaReported": "سُجّل بواسطة {name} في {date}",
+    "metaUpdated": "آخر تحديث في {date}",
+    "existingNoteLabel": "ملاحظة الفني",
+    "startWork": "بدء الإصلاح",
+    "startingWork": "جارٍ التحديث…",
+    "resolveAction": "تأكيد الحل",
+    "resolving": "جارٍ الإغلاق…",
+    "noteLabel": "ملاحظة الفني",
+    "notePlaceholder": "اذكر خطوات التشخيص أو الإصلاح المنفّذ…",
+    "noteHint": "يجب كتابة 10 أحرف على الأقل عند إغلاق البلاغ كتم الحل.",
+    "cancelTicket": "إلغاء البلاغ",
+    "confirmCancelPrompt": "هل تريد إلغاء البلاغ المفتوح #{id}؟ سيُحذف البلاغ نهائياً.",
+    "confirmCancelYes": "نعم، إلغاء البلاغ",
+    "confirmCancelNo": "الإبقاء على البلاغ",
+    "canceling": "جارٍ الإلغاء…",
+    "resolvedBanner": "تم حل هذا البلاغ وإغلاقه.",
+    "studentReadOnly": "تحديث حالة البلاغ متاح لفنيي المعامل فقط.",
+    "updateSuccess": "تم تحديث البلاغ #{id} إلى حالة «{status}».",
+    "cancelSuccess": "تم إلغاء البلاغ #{id}.",
+    "close": "إغلاق"
+  },
+  "validation": {
+    "labId": "يرجى اختيار معمل جامعي صحيح.",
+    "workstationId": "أدخل رقم جهاز أو منضدة بين 1 و40 حرفاً.",
+    "category": "اختر فئة عطل صحيحة.",
+    "priority": "اختر مستوى أولوية صحيحاً.",
+    "summary": "يجب أن يتراوح وصف المشكلة بين 10 و300 حرف.",
+    "note": "يجب أن تتضمن ملاحظة الحل 10 أحرف على الأقل.",
+    "username": "يرجى إدخال اسم المستخدم.",
+    "password": "يرجى إدخال كلمة المرور."
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "اسم المستخدم أو كلمة المرور غير صحيحة. يرجى المحاولة مجدداً.",
+    "AUTH_REQUIRED": "يرجى تسجيل الدخول لإتمام هذا الإجراء.",
+    "CSRF_DENIED": "انتهت صلاحية رمز الحماية. حدّث الصفحة أو أعد تسجيل الدخول.",
+    "ORIGIN_DENIED": "تم رفض الطلب لعدم تطابق مصدر الصفحة.",
+    "FORBIDDEN": "ليست لديك صلاحية لتنفيذ هذا الإجراء.",
+    "NOT_FOUND": "تعذّر العثور على السجل المطلوب.",
+    "DUPLICATE": "يوجد بلاغ مفتوح بالفعل لنفس المعمل والجهاز والفئة.",
+    "INVALID_TRANSITION": "لا يمكن نقل البلاغ إلى هذه الحالة من حالته الحالية.",
+    "INVALID_JSON": "تعذّرت قراءة بيانات الطلب.",
+    "VALIDATION_ERROR": "يرجى مراجعة الحقول المميّزة والمحاولة مجدداً.",
+    "NETWORK": "تعذّر الاتصال بخادم لاب كير. تحقّق من الشبكة وحاول مجدداً.",
+    "SERVER": "حدث خطأ غير متوقع في الخادم. يرجى المحاولة بعد قليل."
+  },
+  "loading": {
+    "requests": "جارٍ تحميل بلاغات المعامل…",
+    "labs": "جارٍ تحميل المعامل…"
+  },
+  "footer": {
+    "course": "جامعة MSA · CSE362c / CSE5531 · خريف 2026",
+    "note": "بُني بتقنيات HTML5 وCSS3 ووحدات ES القياسية وExpress 5 وnode:sqlite."
+  }
+}

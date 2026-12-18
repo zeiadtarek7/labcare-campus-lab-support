@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3F5F9" id="meta-theme-color">
+  <meta name="description" content="" id="meta-description">
+  <title>LabCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="app.skipToContent"></a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#requests-section">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+            <rect x="3" y="4" width="18" height="12" rx="1"></rect>
+            <path d="M8 20h8M12 16v4M7 10h3l1.5-2.5L13.5 12 15 10h2"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" translate="no" data-i18n="app.brandName"></span>
+          <span class="brand-tag" data-i18n="app.brandTag"></span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" data-i18n-aria-label="nav.ariaLabel">
+        <a class="nav-link" href="#requests-section" data-i18n="nav.requests"></a>
+        <a class="nav-link" href="#labs-section" data-i18n="nav.labs"></a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-compact" id="lang-toggle" data-i18n="nav.switchLang"></button>
+        <button type="button" class="btn btn-ghost btn-compact" id="theme-toggle" data-i18n="nav.themeToDark"></button>
+        <div class="account-slot" id="account-slot">
+          <button type="button" class="btn btn-primary btn-compact" id="auth-open-btn" data-i18n="nav.signIn"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <section class="intro-band" aria-labelledby="page-heading">
+      <div class="intro-copy">
+        <h1 id="page-heading" data-i18n="hero.heading"></h1>
+        <p class="intro-lead" data-i18n="hero.lead"></p>
+      </div>
+      <div class="intro-action">
+        <button type="button" class="btn btn-primary" id="new-request-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"></path>
+          </svg>
+          <span data-i18n="nav.newRequest"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="metrics-strip" id="metrics-strip" data-i18n-aria-label="metrics.ariaLabel">
+      <div class="metric-item">
+        <span class="metric-value metric-open" id="metric-open">0</span>
+        <span class="metric-label" data-i18n="metrics.open"></span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-value metric-progress" id="metric-progress">0</span>
+        <span class="metric-label" data-i18n="metrics.inProgress"></span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-value metric-resolved" id="metric-resolved">0</span>
+        <span class="metric-label" data-i18n="metrics.resolved"></span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-value" id="metric-labs">0</span>
+        <span class="metric-label" data-i18n="metrics.totalLabs"></span>
+      </div>
+    </section>
+
+    <section id="requests-section" class="content-section" aria-labelledby="requests-heading">
+      <div class="section-header">
+        <h2 id="requests-heading" data-i18n="filters.sectionTitle"></h2>
+        <p class="results-count" id="results-count" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <form class="filter-bar" id="filter-form" autocomplete="off">
+        <div class="field field-search">
+          <label for="filter-q" data-i18n="filters.searchLabel"></label>
+          <input type="search" id="filter-q" name="q" maxlength="120" data-i18n-placeholder="filters.searchPlaceholder">
+        </div>
+        <div class="field">
+          <label for="filter-lab" data-i18n="filters.labLabel"></label>
+          <select id="filter-lab" name="labId">
+            <option value="" data-i18n="filters.allLabs"></option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-status" data-i18n="filters.statusLabel"></label>
+          <select id="filter-status" name="status">
+            <option value="" data-i18n="filters.allStatuses"></option>
+            <option value="open" data-i18n="status.open"></option>
+            <option value="in_progress" data-i18n="status.in_progress"></option>
+            <option value="resolved" data-i18n="status.resolved"></option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-category" data-i18n="filters.categoryLabel"></label>
+          <select id="filter-category" name="category">
+            <option value="" data-i18n="filters.allCategories"></option>
+            <option value="hardware" data-i18n="category.hardware"></option>
+            <option value="software" data-i18n="category.software"></option>
+            <option value="network" data-i18n="category.network"></option>
+            <option value="equipment" data-i18n="category.equipment"></option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-priority" data-i18n="filters.priorityLabel"></label>
+          <select id="filter-priority" name="priority">
+            <option value="" data-i18n="filters.allPriorities"></option>
+            <option value="high" data-i18n="priority.high"></option>
+            <option value="medium" data-i18n="priority.medium"></option>
+            <option value="low" data-i18n="priority.low"></option>
+          </select>
+        </div>
+        <div class="filter-reset-wrap">
+          <button type="button" class="btn btn-ghost btn-compact" id="filter-reset-btn" data-i18n="filters.reset"></button>
+        </div>
+      </form>
+
+      <div id="requests-feedback" class="inline-alert" role="alert" hidden></div>
+      <div id="requests-grid" class="requests-grid" aria-busy="false"></div>
+    </section>
+
+    <section id="labs-section" class="content-section" aria-labelledby="labs-heading">
+      <div class="section-header">
+        <h2 id="labs-heading" data-i18n="labs.sectionTitle"></h2>
+      </div>
+      <div id="labs-grid" class="labs-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.course"></p>
+      <p data-i18n="footer.note"></p>
+    </div>
+  </footer>
+
+  <!-- Toast / Live announcement region -->
+  <div id="status-live" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Sign-In Dialog -->
+  <dialog id="auth-dialog" class="modal" aria-labelledby="auth-dialog-title">
+    <form id="auth-form" class="modal-form" method="dialog" novalidate>
+      <div class="modal-header">
+        <h2 id="auth-dialog-title" data-i18n="auth.dialogTitle"></h2>
+        <button type="button" class="btn-icon" data-close-dialog="auth-dialog" data-i18n-aria-label="auth.cancel">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <p class="modal-intro" data-i18n="auth.dialogIntro"></p>
+
+      <div id="auth-error" class="inline-alert inline-alert-error" role="alert" hidden></div>
+
+      <div class="field">
+        <label for="login-username" data-i18n="auth.usernameLabel"></label>
+        <input type="text" id="login-username" name="username" required autocomplete="username" spellcheck="false" data-i18n-placeholder="auth.usernamePlaceholder">
+        <p class="field-error" id="err-username" hidden></p>
+      </div>
+
+      <div class="field">
+        <label for="login-password" data-i18n="auth.passwordLabel"></label>
+        <input type="password" id="login-password" name="password" required autocomplete="current-password" data-i18n-placeholder="auth.passwordPlaceholder">
+        <p class="field-error" id="err-password" hidden></p>
+      </div>
+
+      <div class="demo-credentials">
+        <h3 data-i18n="auth.demoHintTitle"></h3>
+        <ul>
+          <li data-i18n="auth.demoStudent1"></li>
+          <li data-i18n="auth.demoStudent2"></li>
+          <li data-i18n="auth.demoTech1"></li>
+        </ul>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close-dialog="auth-dialog" data-i18n="auth.cancel"></button>
+        <button type="submit" class="btn btn-primary" id="auth-submit-btn" data-i18n="auth.submit"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Create Request Dialog (J2) -->
+  <dialog id="create-dialog" class="modal" aria-labelledby="create-dialog-title">
+    <form id="create-form" class="modal-form" method="dialog" novalidate>
+      <div class="modal-header">
+        <h2 id="create-dialog-title" data-i18n="create.dialogTitle"></h2>
+        <button type="button" class="btn-icon" data-close-dialog="create-dialog" data-i18n-aria-label="create.cancel">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <p class="modal-intro" data-i18n="create.dialogIntro"></p>
+
+      <div id="create-error" class="inline-alert inline-alert-error" role="alert" hidden></div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="create-lab" data-i18n="create.labLabel"></label>
+          <select id="create-lab" name="labId" required>
+            <option value="" data-i18n="create.labPlaceholder"></option>
+          </select>
+          <p class="field-error" id="err-labId" hidden></p>
+        </div>
+        <div class="field">
+          <label for="create-workstation" data-i18n="create.workstationLabel"></label>
+          <input type="text" id="create-workstation" name="workstationId" required maxlength="40" autocomplete="off" spellcheck="false" data-i18n-placeholder="create.workstationPlaceholder">
+          <p class="field-hint" data-i18n="create.workstationHint"></p>
+          <p class="field-error" id="err-workstationId" hidden></p>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="create-category" data-i18n="create.categoryLabel"></label>
+          <select id="create-category" name="category" required>
+            <option value="hardware" data-i18n="category.hardware"></option>
+            <option value="software" data-i18n="category.software"></option>
+            <option value="network" data-i18n="category.network"></option>
+            <option value="equipment" data-i18n="category.equipment"></option>
+          </select>
+          <p class="field-error" id="err-category" hidden></p>
+        </div>
+        <div class="field">
+          <label for="create-priority" data-i18n="create.priorityLabel"></label>
+          <select id="create-priority" name="priority" required>
+            <option value="low" data-i18n="priority.low"></option>
+            <option value="medium" selected data-i18n="priority.medium"></option>
+            <option value="high" data-i18n="priority.high"></option>
+          </select>
+          <p class="field-error" id="err-priority" hidden></p>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="create-summary" data-i18n="create.summaryLabel"></label>
+        <textarea id="create-summary" name="summary" rows="4" required minlength="10" maxlength="300" data-i18n-placeholder="create.summaryPlaceholder"></textarea>
+        <div class="field-meta">
+          <p class="field-hint" data-i18n="create.summaryHint"></p>
+          <span class="char-counter" id="summary-counter">0/300</span>
+        </div>
+        <p class="field-error" id="err-summary" hidden></p>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close-dialog="create-dialog" data-i18n="create.cancel"></button>
+        <button type="submit" class="btn btn-primary" id="create-submit-btn" data-i18n="create.submit"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Review / Update / Cancel Dialog (J3) -->
+  <dialog id="review-dialog" class="modal" aria-labelledby="review-dialog-title">
+    <div class="modal-form">
+      <div class="modal-header">
+        <h2 id="review-dialog-title"></h2>
+        <button type="button" class="btn-icon" data-close-dialog="review-dialog" data-i18n-aria-label="review.close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="review-body" class="review-body"></div>
+      <div id="review-error" class="inline-alert inline-alert-error" role="alert" hidden></div>
+      <div id="review-controls" class="review-controls"></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

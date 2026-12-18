@@ -1,0 +1,188 @@
+{
+  "app": {
+    "title": "LabCare — Campus Laboratory Support",
+    "metaDescription": "MSA University campus laboratory maintenance and technical support desk.",
+    "brandName": "LabCare",
+    "brandTag": "MSA University · Engineering & CS Labs",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "ariaLabel": "Primary navigation",
+    "requests": "Requests",
+    "labs": "Labs",
+    "newRequest": "Report Issue",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "switchLang": "العربية",
+    "switchLangAria": "Switch language to Arabic",
+    "themeToDark": "Dark",
+    "themeToLight": "Light",
+    "themeAriaDark": "Switch to dark theme",
+    "themeAriaLight": "Switch to light theme"
+  },
+  "hero": {
+    "heading": "Campus Laboratory Support",
+    "lead": "Track workstation faults, network drops, and lab bench equipment across Engineering and Computer Science buildings."
+  },
+  "metrics": {
+    "ariaLabel": "Support queue summary",
+    "open": "Open",
+    "inProgress": "In Progress",
+    "resolved": "Resolved",
+    "totalLabs": "Active Labs"
+  },
+  "filters": {
+    "sectionTitle": "Support Queue",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search summary, workstation, or lab…",
+    "labLabel": "Laboratory",
+    "allLabs": "All labs",
+    "statusLabel": "Status",
+    "allStatuses": "All statuses",
+    "categoryLabel": "Category",
+    "allCategories": "All categories",
+    "priorityLabel": "Priority",
+    "allPriorities": "All priorities",
+    "reset": "Reset Filters",
+    "resultsCount": "{count} requests shown",
+    "resultsCountSingle": "1 request shown"
+  },
+  "status": {
+    "open": "Open",
+    "in_progress": "In Progress",
+    "resolved": "Resolved"
+  },
+  "category": {
+    "hardware": "Hardware",
+    "software": "Software",
+    "network": "Network",
+    "equipment": "Lab Equipment"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High"
+  },
+  "roles": {
+    "student": "Student",
+    "technician": "Technician"
+  },
+  "card": {
+    "ticketId": "#{id}",
+    "reportedBy": "Reported by {name}",
+    "assignedTo": "Assigned to {name}",
+    "unassigned": "Awaiting assignment",
+    "updatedAt": "Updated {date}",
+    "reviewAction": "Review Request",
+    "detailsAction": "View Details",
+    "cancelAction": "Cancel Request",
+    "noteLabel": "Technician Note"
+  },
+  "empty": {
+    "title": "No matching lab requests",
+    "body": "Adjust your filters or submit a new fault report for a workstation or bench.",
+    "action": "Clear Filters"
+  },
+  "labs": {
+    "sectionTitle": "Campus Laboratories",
+    "buildingFloor": "{building} · Floor {floor}",
+    "capacity": "{count} stations",
+    "openCount": "{count} open",
+    "filterByLab": "View Requests"
+  },
+  "auth": {
+    "dialogTitle": "Sign In to LabCare",
+    "dialogIntro": "Use your university lab account to submit new fault reports or manage tickets.",
+    "usernameLabel": "Username",
+    "usernamePlaceholder": "e.g., student1…",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter password…",
+    "submit": "Sign In",
+    "submitting": "Signing in…",
+    "cancel": "Close",
+    "demoHintTitle": "Demo Accounts (Fall 2026)",
+    "demoStudent1": "Student: student1 / StudentPass1!",
+    "demoStudent2": "Student: student2 / StudentPass2!",
+    "demoTech1": "Technician: tech1 / TechPass2026!",
+    "signedInAs": "{name}",
+    "signInSuccess": "Signed in as {name}.",
+    "signOutSuccess": "You have signed out."
+  },
+  "create": {
+    "dialogTitle": "Report a Laboratory Issue",
+    "dialogIntro": "Describe the fault clearly so technicians can reproduce and repair the station quickly.",
+    "labLabel": "Laboratory",
+    "labPlaceholder": "Select a laboratory…",
+    "workstationLabel": "Workstation or Bench ID",
+    "workstationPlaceholder": "e.g., WS-14 or BENCH-03…",
+    "workstationHint": "Up to 40 characters.",
+    "categoryLabel": "Issue Category",
+    "priorityLabel": "Priority",
+    "summaryLabel": "Problem Summary",
+    "summaryPlaceholder": "Describe what failed and when it happens…",
+    "summaryHint": "Minimum 10 characters, maximum 300.",
+    "submit": "Submit Request",
+    "submitting": "Submitting…",
+    "cancel": "Cancel",
+    "successToast": "Request #{id} submitted for {lab} ({workstation}).",
+    "signInRequired": "Sign in to report a laboratory issue."
+  },
+  "review": {
+    "dialogTitle": "Request #{id}",
+    "labWorkstation": "{lab} — {workstation}",
+    "statusLabel": "Current Status",
+    "summaryLabel": "Reported Issue",
+    "metaReported": "Reported by {name} on {date}",
+    "metaUpdated": "Last updated {date}",
+    "existingNoteLabel": "Technician Note",
+    "startWork": "Start Repair",
+    "startingWork": "Updating…",
+    "resolveAction": "Mark Resolved",
+    "resolving": "Resolving…",
+    "noteLabel": "Technician Note",
+    "notePlaceholder": "Describe diagnostics performed or fix applied…",
+    "noteHint": "At least 10 characters are required when marking a request resolved.",
+    "cancelTicket": "Cancel Request",
+    "confirmCancelPrompt": "Cancel open request #{id}? This permanently removes the ticket.",
+    "confirmCancelYes": "Yes, Cancel Request",
+    "confirmCancelNo": "Keep Request",
+    "canceling": "Canceling…",
+    "resolvedBanner": "This request has been resolved and closed.",
+    "studentReadOnly": "Only laboratory technicians can change request status.",
+    "updateSuccess": "Request #{id} updated to {status}.",
+    "cancelSuccess": "Request #{id} canceled.",
+    "close": "Close"
+  },
+  "validation": {
+    "labId": "Please select a valid campus laboratory.",
+    "workstationId": "Enter a workstation or bench ID between 1 and 40 characters.",
+    "category": "Select a valid issue category.",
+    "priority": "Select a valid priority level.",
+    "summary": "Problem summary must be between 10 and 300 characters.",
+    "note": "Resolution note must be at least 10 characters.",
+    "username": "Enter your username.",
+    "password": "Enter your password."
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "Invalid username or password. Check your credentials and try again.",
+    "AUTH_REQUIRED": "Please sign in to perform this action.",
+    "CSRF_DENIED": "Security token expired. Refresh or sign in again.",
+    "ORIGIN_DENIED": "Request rejected due to cross-origin protection.",
+    "FORBIDDEN": "You do not have permission to perform this action.",
+    "NOT_FOUND": "The requested record could not be found.",
+    "DUPLICATE": "An open request already exists for this laboratory, workstation, and category.",
+    "INVALID_TRANSITION": "This status change is not allowed from the current state.",
+    "INVALID_JSON": "The request payload could not be parsed.",
+    "VALIDATION_ERROR": "Please review the highlighted fields and try again.",
+    "NETWORK": "Unable to reach the LabCare server. Check your connection and try again.",
+    "SERVER": "Something went wrong on the server. Please try again shortly."
+  },
+  "loading": {
+    "requests": "Loading laboratory requests…",
+    "labs": "Loading laboratories…"
+  },
+  "footer": {
+    "course": "MSA University · CSE362c / CSE5531 · Fall 2026",
+    "note": "Built with pure HTML5, CSS3, ES Modules, Express 5, and node:sqlite."
+  }
+}
